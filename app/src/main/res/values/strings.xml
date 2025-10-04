@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">TSDMH_7S21_252_HCA_P1E5</string>
+    <string name="p1t1">Confirmacion de actividades</string>
+
+
+    <string name="p1ll1">Ingrese su nombre</string>
+    <string name="p1h1">Aqui tu nombre</string>
+    <string name="p1btn1">Confirmar Saludo!!!</string>
+
+<string name="p2t1">Confirmacion de mensaje</string>
+    <string name="p2btn1">Aceptar Mensaje</string>
+    <string name="p2btn2">Cancelar Mensaje</string>
+</resources>
